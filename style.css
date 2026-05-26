@@ -1,0 +1,14 @@
+body {
+    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
+}
+
+.hero-section {
+    height: 50vh;
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    color: white;
+}
+
+h2 {
+    font-weight: bold;
+}
